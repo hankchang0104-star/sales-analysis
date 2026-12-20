@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>銷售資料分析｜2026 年 9 月</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="data/original.js"></script><script defer src="data/updated.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">▥</span> 銷售分析中心</div><span>2026 年 9 月 · 教學模擬資料</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">營運數據 / 月度分析</p><h1>銷售總覽</h1><p class="sub">追蹤淨銷售額、商品表現與分類貢獻。</p></div>
+<div class="switch" aria-label="資料版本"><button data-version="original" aria-pressed="false">更新前</button><button data-version="updated" aria-pressed="true">更新後</button></div></section>
+<div class="status" id="status" aria-live="polite"></div>
+<section class="kpis" id="kpis" aria-label="關鍵指標"></section>
+<section class="charts">
+<article class="panel wide"><div class="panel-head"><div><h2>每日淨銷售額</h2><p>2026/09/01 – 09/30 · 新臺幣</p></div><label class="toggle"><input type="checkbox" id="compare" checked> 比較另一版本</label></div><div class="legend" id="lineLegend"></div><div class="canvas-wrap"><canvas id="daily" aria-label="每日淨銷售額折線圖" role="img"></canvas></div><details><summary>查看每日明細</summary><div id="dailyTable" class="table-wrap"></div></details></article>
+<article class="panel"><div class="panel-head"><div><h2>商品淨銷售額</h2><p>依金額由高至低排序</p></div></div><div id="products" class="bars"></div></article>
+<article class="panel"><div class="panel-head"><div><h2>分類銷售額占比</h2><p>以淨銷售額計算</p></div></div><div id="pie" class="pie"></div><div id="categoryLegend" class="category-legend"></div></article>
+<article class="panel"><div class="panel-head"><div><h2>通路比較</h2><p>各通路的淨銷售額</p></div></div><div id="channels" class="bars"></div></article>
+<article class="panel"><div class="panel-head"><div><h2>售出數量與淨銷售額</h2><p>每點為一筆商品日銷售紀錄</p></div></div><div class="canvas-wrap scatter-wrap"><canvas id="scatter" role="img" aria-label="售出數量與淨銷售額散佈圖"></canvas></div></article>
+<article class="panel wide"><div class="panel-head"><div><h2>更新驗證</h2><p>比較兩份快照 · 主鍵 sale_id</p></div></div><div id="validation" class="table-wrap"></div><p class="note">淨銷售額 = 單價 ×（售出數量 − 退貨數量）。兩份快照均為 300 筆，不串接。</p></article>
+</section>
+<footer>銷售資料分析作業 · 資料為模擬資料 · 幣別 TWD · <a href="README.md">專案說明</a></footer>
+</main><div id="tooltip" role="tooltip" hidden></div>
+</body></html>
