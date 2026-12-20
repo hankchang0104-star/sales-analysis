@@ -10,5 +10,6 @@ CREATE TABLE IF NOT EXISTS sales (
  channel VARCHAR(100) NOT NULL,
  unit_price INT NOT NULL CHECK (unit_price >= 0),
  quantity INT NOT NULL CHECK (quantity >= 0),
- returned_quantity INT NOT NULL CHECK (returned_quantity BETWEEN 0 AND quantity)
+ returned_quantity INT NOT NULL,
+ CONSTRAINT chk_returned_quantity CHECK (returned_quantity BETWEEN 0 AND quantity)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
